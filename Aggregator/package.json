@@ -1,0 +1,10 @@
+{
+  "name": "briteverify-aggregator",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "csv-stringify": "^6.4.6",
+    "ssh2": "^1.15.0"
+  }
+}

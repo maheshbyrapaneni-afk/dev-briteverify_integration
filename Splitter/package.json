@@ -1,0 +1,10 @@
+{
+  "name": "briteverify-splitter",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "csv-parse": "^5.5.5",
+    "iconv-lite": "^0.6.3"
+  }
+}
